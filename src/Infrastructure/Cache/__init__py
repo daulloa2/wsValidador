@@ -1,0 +1,13 @@
+"""
+Módulo de caché Redis para optimización de rendimiento.
+
+Este módulo proporciona Services de caché distribuido utilizando Redis
+con funcionalidades avanzadas como pool de conexiones, decoradores automáticos
+y métricas de rendimiento.
+"""
+
+from .CacheRedisService import ServicioCacheRedis
+
+__all__ = [
+    "ServicioCacheRedis"
+]
